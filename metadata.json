@@ -1,0 +1,6 @@
+{
+  "name": "Caldas: Zona Sur",
+  "description": "Juego de acción Caldasrotten en mundo abierto 3D ambientado en toda el área urbana de Caldas, Antioquia, con vehículos robables, peatones, misiones secundarias, clima dinámico, mapa GPS y análisis inteligente de documentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
